@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AgriSathi logo">
+  <defs>
+    <linearGradient id="asGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b7a43"/>
+      <stop offset="100%" stop-color="#0f5132"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#f4a261"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#asGrad)"/>
+  <circle cx="42" cy="19" r="7" fill="url(#sunGrad)" opacity="0.95"/>
+  <path d="M16 44 C18 28, 30 20, 44 21 C43 35, 34 45, 16 44 Z" fill="#ffffff" opacity="0.96"/>
+  <path d="M16 44 C26 35, 33 28, 43 22" fill="none" stroke="#1b7a43" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M25 36 L23 28" fill="none" stroke="#1b7a43" stroke-width="2" stroke-linecap="round"/>
+  <path d="M31 31 L30 24" fill="none" stroke="#1b7a43" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M13 48 Q32 42 51 48" fill="none" stroke="#b7e4c7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M18 53 Q32 49 46 53" fill="none" stroke="#74c69d" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

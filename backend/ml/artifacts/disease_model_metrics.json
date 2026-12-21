@@ -1,0 +1,44 @@
+{
+  "selected_model": "Extra Trees",
+  "dataset": "PlantVillage (real leaf images subset)",
+  "dataset_images": 405,
+  "num_features": 132,
+  "num_classes": 9,
+  "classes": [
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy"
+  ],
+  "test_accuracy": 0.8889,
+  "macro_f1": 0.8839,
+  "model_comparison": [
+    {
+      "model": "Random Forest",
+      "cv_accuracy": 0.8363,
+      "cv_std": 0.029,
+      "test_accuracy": 0.8765,
+      "macro_f1": 0.8706
+    },
+    {
+      "model": "Extra Trees",
+      "cv_accuracy": 0.8456,
+      "cv_std": 0.0179,
+      "test_accuracy": 0.8889,
+      "macro_f1": 0.8839
+    },
+    {
+      "model": "RBF SVM",
+      "cv_accuracy": 0.8303,
+      "cv_std": 0.0164,
+      "test_accuracy": 0.9136,
+      "macro_f1": 0.9109
+    }
+  ],
+  "trained_at": "2026-12-21T15:26:20.252533+00:00"
+}

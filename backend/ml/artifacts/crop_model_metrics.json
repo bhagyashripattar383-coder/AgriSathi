@@ -1,0 +1,72 @@
+{
+  "selected_model": "Gaussian Naive Bayes",
+  "test_accuracy": 0.9955,
+  "macro_f1": 0.9954,
+  "dataset_rows": 2200,
+  "num_classes": 22,
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "feature_importances": {},
+  "model_comparison": [
+    {
+      "model": "Decision Tree",
+      "cv_accuracy": 0.9841,
+      "cv_std": 0.0073,
+      "test_accuracy": 0.9818,
+      "macro_f1": 0.9817
+    },
+    {
+      "model": "Gaussian Naive Bayes",
+      "cv_accuracy": 0.9949,
+      "cv_std": 0.0042,
+      "test_accuracy": 0.9955,
+      "macro_f1": 0.9954
+    },
+    {
+      "model": "RBF SVM",
+      "cv_accuracy": 0.9818,
+      "cv_std": 0.0082,
+      "test_accuracy": 0.9886,
+      "macro_f1": 0.9886
+    },
+    {
+      "model": "Random Forest",
+      "cv_accuracy": 0.9943,
+      "cv_std": 0.0048,
+      "test_accuracy": 0.9955,
+      "macro_f1": 0.9955
+    }
+  ],
+  "trained_at": "2026-12-21T14:53:38.354305+00:00"
+}

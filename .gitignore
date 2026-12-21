@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+backend/.env
+backend/.local_secret_key
+.local_secret_key
+
+# Raw downloaded image cache (reproducible via backend/ml/train_disease_model.py)
+backend/ml/data/plantvillage/
+
+# Database
+*.db
+*.sqlite3
+backend/agrisathi.db
+
+# Testing / IDE
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary uploads
+backend/uploads/
